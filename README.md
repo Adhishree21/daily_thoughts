@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-11-30**
+## 🗓️ Date: **2026-12-01**
 
 ### 💬 Today's Insight:
 ```
-> Always do right; this will gratify some people and astonish the rest. ❤️ - Mark Twain
+> Strive not to be a success, but rather to be of value. ❤️ - Albert Einstein
 ```
 
 --- 
