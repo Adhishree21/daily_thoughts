@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-05**
+## 🗓️ Date: **2026-12-06**
 
 ### 💬 Today's Insight:
 ```
-> We must trust to nothing but facts: These are presented to us by Nature, and cannot deceive. ❤️ - Antoine Lavoisier
+> What is freedom of expression? Without the freedom to offend, it ceases to exist. ❤️ - Salman Rushdie
 ```
 
 --- 
