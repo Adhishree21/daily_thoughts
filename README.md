@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-06**
+## 🗓️ Date: **2026-12-07**
 
 ### 💬 Today's Insight:
 ```
-> What is freedom of expression? Without the freedom to offend, it ceases to exist. ❤️ - Salman Rushdie
+> The future belongs to those who believe in the beauty of their dreams. ❤️ - Eleanor Roosevelt
 ```
 
 --- 
