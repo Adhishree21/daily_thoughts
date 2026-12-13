@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-12**
+## 🗓️ Date: **2026-12-13**
 
 ### 💬 Today's Insight:
 ```
-> Happiness can be found, even in the darkest of times, if one only remembers to turn on the light. ❤️ - J.K. Rowling
+> Self-belief and hard work will always earn you success. ❤️ - Virat Kohli
 ```
 
 --- 
