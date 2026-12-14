@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-13**
+## 🗓️ Date: **2026-12-14**
 
 ### 💬 Today's Insight:
 ```
-> Self-belief and hard work will always earn you success. ❤️ - Virat Kohli
+> It is our choices... that show what we truly are, far more than our abilities. ❤️ - J.K. Rowling
 ```
 
 --- 
