@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-14**
+## 🗓️ Date: **2026-12-15**
 
 ### 💬 Today's Insight:
 ```
-> It is our choices... that show what we truly are, far more than our abilities. ❤️ - J.K. Rowling
+> Cowards die many times before their deaths; the valiant never taste of death but once. ❤️ - William Shakespeare
 ```
 
 --- 
