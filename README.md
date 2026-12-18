@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-17**
+## 🗓️ Date: **2026-12-18**
 
 ### 💬 Today's Insight:
 ```
-> We are what our thoughts have made us; so take care about what you think. ❤️ - Swami Vivekananda
+> The mind is everything. What you think you become. ❤️ - Buddha
 ```
 
 --- 
