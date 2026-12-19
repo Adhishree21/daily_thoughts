@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-18**
+## 🗓️ Date: **2026-12-19**
 
 ### 💬 Today's Insight:
 ```
-> The mind is everything. What you think you become. ❤️ - Buddha
+> Ask not what your country can do for you – ask what you can do for your country. ❤️ - John F. Kennedy
 ```
 
 --- 
