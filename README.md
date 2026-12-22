@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-21**
+## 🗓️ Date: **2026-12-22**
 
 ### 💬 Today's Insight:
 ```
-> What is freedom of expression? Without the freedom to offend, it ceases to exist. ❤️ - Salman Rushdie
+> Love all, trust a few, do wrong to none. ❤️ - William Shakespeare
 ```
 
 --- 
