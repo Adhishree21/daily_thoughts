@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-24**
+## 🗓️ Date: **2026-12-25**
 
 ### 💬 Today's Insight:
 ```
-> It is never too late to be what you might have been. ❤️ - George Eliot
+> Love all, trust a few, do wrong to none. ❤️ - William Shakespeare
 ```
 
 --- 
