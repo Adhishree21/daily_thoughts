@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-25**
+## 🗓️ Date: **2026-12-26**
 
 ### 💬 Today's Insight:
 ```
-> Love all, trust a few, do wrong to none. ❤️ - William Shakespeare
+> The way to get started is to quit talking and begin doing. ❤️ - Walt Disney
 ```
 
 --- 
