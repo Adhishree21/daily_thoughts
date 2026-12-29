@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2026-12-28**
+## 🗓️ Date: **2026-12-29**
 
 ### 💬 Today's Insight:
 ```
-> It is the function of science to discover the existence of a general reign of order in nature and to find the causes governing this order. ❤️ - Dmitri Mendeleev
+> Believe you can and you're halfway there. ❤️ - Theodore Roosevelt
 ```
 
 --- 
