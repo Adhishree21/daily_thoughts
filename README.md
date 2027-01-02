@@ -4,11 +4,11 @@
 
 _Your daily spark of wisdom!_
 
-## 🗓️ Date: **2027-01-01**
+## 🗓️ Date: **2027-01-02**
 
 ### 💬 Today's Insight:
 ```
-> All science is either physics or stamp collecting. ❤️ - Ernest Rutherford
+> Do your little bit of good where you are; it's those little bits of good put together that overwhelm the world. ❤️ - Desmond Tutu
 ```
 
 --- 
